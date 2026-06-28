@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- All these lines are important(Page 7  meta viewport) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DecodeLabs | Responsive Fluidity</title>
+    <meta name="description" content="Project 2: Responsive Web Layout by DecodeLabs.">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <!-- ========================================== -->
+    <!-- SKIP LINK: For Accessibility (A11y)    -->
+    <!-- ========================================== -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- ========================================== -->
+    <!-- HEADER: Mobile-First Navigation            -->
+    <!-- ========================================== -->
+    <header class="header">
+        <div class="container header__inner">
+
+            <!-- Logo -->
+            <div class="logo">
+                <a href="#" class="logo__link">DecodeLabs</a>
+            </div>
+
+            <!-- ===== HAMBURGER CHECKBOX HACK ===== -->
+            <!-- Input hidden, Label visible (on Mobile ) -->
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle Navigation">
+                <!-- its is  simple hamburger icon (3 lines) -->
+                <span class="hamburger-icon"></span>
+            </label>
+
+            <!-- Navigation -->
+            <nav class="nav" aria-label="Main Navigation">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link nav__link--active">Home</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="#services" class="nav__link">Services</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========================================== -->
+    <!-- MAIN CONTENT                              -->
+    <!-- ========================================== -->
+    <main id="main-content" class="main">
+
+        <!-- ===== HERO ===== -->
+        <section id="home" class="hero">
+            <div class="container hero__inner">
+                <div class="hero__content">
+                    <h1 class="hero__title">The Art of <span>Fluidity</span></h1>
+                    <p class="hero__subtitle">
+                        Building responsive architectures from the content out. 
+                        Perfect on any device, with absolute clarity.
+                    </p>
+                    <a href="#services" class="button button--primary">Explore Our Work</a>
+                </div>
+                <div class="hero__image">
+                    <!-- Fluid image with explicit dimensions (CLS prevention) -->
+                    <img src="https://picsum.photos/seed/fluid/600/400" alt="Abstract fluid design" width="600" height="400" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT (Fluidity Concepts) ===== -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">Content is <span>Water</span></h2>
+                <div class="about__grid">
+                    <article class="about__card">
+                        <h3>Mobile-First</h3>
+                        <p>Design for the smallest screen first, then expand. Prioritizes core content.</p>
+                    </article>
+                    <article class="about__card">
+                        <h3>Fluid Typography</h3>
+                        <p>Using <code>clamp()</code> to scale text smoothly between devices without breakpoints.</p>
+                    </article>
+                    <article class="about__card">
+                        <h3>Touch Targets</h3>
+                        <p>Minimum 44x44px tap targets. Designed for thumbs, not just cursors (Page 15).</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SERVICES (Grid + Flexbox Harmony) ===== -->
+        <section id="services" class="services">
+            <div class="container">
+                <h2 class="section-title">Our <span>Services</span></h2>
+                <div class="services__grid">
+                    <div class="card card--service">
+                        <div class="card__icon">📐</div>
+                        <h3 class="card__title">IA Architecture</h3>
+                        <p class="card__desc">Structured content that flows logically on any viewport.</p>
+                    </div>
+                    <div class="card card--service">
+                        <div class="card__icon">🎨</div>
+                        <h3 class="card__title">Visual Memory</h3>
+                        <p class="card__desc">Pixel-perfect foundations using <strong>Grid &amp; Flexbox</strong> in harmony.</p>
+                    </div>
+                    <div class="card card--service">
+                        <div class="card__icon">♿</div>
+                        <h3 class="card__title">A11y First</h3>
+                        <p class="card__desc">Non-negotiable standards. Perceivable by all assistive tech.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT / QUALITY GATE ===== -->
+        <section id="contact" class="contact">
+            <div class="container contact__inner">
+                <h2 class="section-title">Quality <span>Gate</span></h2>
+                <p class="contact__text">Code does not ship until it passes responsive audits.</p>
+                <div class="contact__badges">
+                    <span class="badge"> Media Queries</span>
+                    <span class="badge"> Mobile-First</span>
+                    <span class="badge"> Clamp()</span>
+                    <span class="badge"> 44px Touch</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========================================== -->
+    <!-- FOOTER                                    -->
+    <!-- ========================================== -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p class="footer__copy">
+                &copy; 2026 <strong>DecodeLabs</strong>. Fluidity in code.
+            </p>
+            <p class="footer__contact">
+                📞 +91 89330 06408 &nbsp;|&nbsp; ✉️ decodelabs.tech@gmail.com
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
